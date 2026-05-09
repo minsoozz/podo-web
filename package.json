@@ -1,0 +1,45 @@
+{
+  "name": "podo-app",
+  "main": "expo-router/entry",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build": "expo export --platform web --clear",
+    "build:perf": "npm run build && npm run perf:bundle",
+    "lint": "expo lint",
+    "lint:ui": "node scripts/check-ui-guardrails.mjs",
+    "perf:bundle": "node scripts/check-bundle-size.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.7.3",
+    "@react-navigation/native": "^7.1.28",
+    "expo": "~55.0.6",
+    "expo-constants": "~55.0.7",
+    "expo-linking": "~55.0.7",
+    "expo-router": "~55.0.5",
+    "expo-secure-store": "~55.0.8",
+    "expo-status-bar": "~55.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-calendars": "^1.1314.0",
+    "react-native-gesture-handler": "~2.30.0",
+    "react-native-reanimated": "4.2.1",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-web": "^0.21.0",
+    "react-native-worklets": "0.7.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/react": "~19.2.2",
+    "eslint": "^9.39.1",
+    "eslint-config-expo": "~55.0.0",
+    "typescript": "~5.9.2"
+  }
+}
